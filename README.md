@@ -1,5 +1,5 @@
-# Brainwave-2.0
-Brainwave 2.0 - AI Powered Interview & Social Skills Development Platform
+# PrepAI
+PrepAI - AI Powered Interview & Social Skills Development Platform
 
 Prototype Video Link: https://youtu.be/skzAe78GBiU?si=Gcg4boW4Fn9-9Jno
 
@@ -7,9 +7,9 @@ An AI-powered full-stack platform that helps users improve interview performance
 
 Overview
 
-Brainwave 2.0 is a MERN stack application designed to help users prepare for interviews while simultaneously improving their communication and confidence.
+PrepAI is a MERN stack application designed to help users prepare for interviews while simultaneously improving their communication and confidence.
 
-Unlike traditional interview preparation platforms, Brainwave evaluates both what you say and how you say it.
+Unlike traditional interview preparation platforms, PrepAI evaluates both what you say and how you say it.
 
 The system combines:
 
@@ -34,7 +34,7 @@ The system generates interview questions tailored specifically to the user's pro
 
 Adaptive Question Difficulty
 
-Instead of asking random questions, Brainwave dynamically adjusts interview difficulty.
+Instead of asking random questions, PrepAI dynamically adjusts interview difficulty.
 
 Difficulty ranges from 1 – 10
 Interview always starts at Level 5
@@ -76,17 +76,16 @@ The final score estimates the candidate's interview readiness by combining knowl
 
 Confidence Analysis
 
-Brainwave doesn't only evaluate answers—it also evaluates user confidence in real time.
+PrepAI doesn't only evaluate answers—it also evaluates user confidence in real time.
 
 Confidence analysis is performed using two independent AI pipelines:
 
-Voice Confidence Detection
 Face & Body Language Detection
 Voice Confidence Detection
 
 The system continuously analyzes the user's voice during the interview.
 
-Unlike traditional frame-by-frame processing, Brainwave processes audio in 1.4-second windows, producing significantly more stable predictions.
+Unlike traditional frame-by-frame processing, PrepAI processes audio in 1.4-second windows, producing significantly more stable predictions.
 
 Processing Pipeline
 1. Audio Collection
@@ -127,9 +126,10 @@ Example output:
 
 Confidence : 85%
 Prediction : Confident
+
 Face & Body Confidence Detection
 
-Brainwave also evaluates non-verbal communication.
+PrepAI also evaluates non-verbal communication.
 
 Using MediaPipe Pose, the application tracks 33 body landmarks in real time while ensuring complete privacy.
 
@@ -141,7 +141,7 @@ Ears
 Wrists
 Shoulders
 
-The system processes approximately 30 frames per second.
+The system processes approximately at 30 frames per second.
 
 Behavioral Metrics
 
